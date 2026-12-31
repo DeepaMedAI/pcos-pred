@@ -11,7 +11,7 @@ st.write("Predict PCOS using Machine Learning")
 models = {
     "Logistic Regression": joblib.load("Logistic_model.pkl"),
     "SVM": joblib.load("svm_model.pkl"),
-    "Naive Bayes": joblib.load("naivebyes_model.pkl"),
+    "Naive Bayes": joblib.load("naivebayes_model.pkl"),
     "Decision Tree": joblib.load("decisiontree_model.pkl")
 }
 
